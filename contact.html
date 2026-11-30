@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us - Brooklynn FC</title>
+<style>body{font-family:Arial,sans-serif;background:#0a0a0a;color:white;margin:0;text-align:center}header{background:linear-gradient(90deg,#FFD700,#fff,#FFD700);color:black;padding:20px}nav{background:#111;padding:10px;display:flex;gap:8px;overflow-x:auto;white-space:nowrap;position:sticky;top:0;z-index:999}nav a{color:#FFD700;text-decoration:none;font-weight:bold;font-size:14px;padding:8px 14px;background:#222;border-radius:20px;border:1px solid #333;flex-shrink:0}.card{background:#1a1a1a;border:2px solid #FFD700;border-radius:15px;max-width:550px;margin:20px auto;padding:25px}.btn{background:#25D366;color:white;border:none;padding:15px 25px;border-radius:12px;font-weight:bold;font-size:16px;cursor:pointer;text-decoration:none;display:inline-block;margin:8px}.btn2{background:#FFD700;color:black;border:none;padding:15px 25px;border-radius:12px;font-weight:bold;font-size:16px;cursor:pointer;text-decoration:none;display:inline-block;margin:8px}input,textarea,select{width:100%;padding:13px;border-radius:10px;border:1px solid #444;background:#222;color:white;font-size:16px;box-sizing:border-box;margin-bottom:12px}label{display:block;text-align:left;margin-bottom:5px;color:#FFD700;font-weight:bold}</style></head>
+<body>
+<header><h1>📞 CONTACT US</h1><p>We Dey Here For You - Hala Madrid!</p></header>
+<nav><a href="index.html">🏠 HOME</a><a href="team.html">⚽ TEAM</a><a href="matches.html">🏟️ MATCHES</a><a href="fixtures.html">📅 FIXTURES</a><a href="news.html">📰 NEWS</a><a href="stadium.html">🏟️ STADIUM</a><a href="goat.html">🐐 GOAT</a><a href="legends.html">👑 LEGENDS</a><a href="history.html">📜 HISTORY</a><a href="fan-zone.html">🎉 FAN ZONE</a><a href="leaderboard.html">🏆 LEADERBOARD</a><a href="fan-chat.html">💬 FAN CHAT</a><a href="predict.html">🎯 PREDICT</a><a href="transfers.html">🔄 TRANSFERS</a><a href="siuuu.html">🔥 SIUUU</a><a href="shop.html">🛍️ SHOP</a><a href="quiz.html">🧠 QUIZ</a><a href="guestbook.html">✍️ GUESTBOOK</a><a href="highlights.html">🎬 HIGHLIGHTS</a><a href="contact.html">📞 CONTACT</a><a href="login.html">🔐 LOGIN</a></nav>
+
+<div class="card" style="border-color:#25D366">
+<h2>💬 Chat Us On WhatsApp - Fastest Reply!</h2>
+<p>For tickets, shop orders, fan club, or anything — chat us directly.</p>
+<a class="btn" href="https://wa.me/2347085259991?text=Hello%20Brooklynn%20FC!%20I%20want%20to%20ask%20about..." target="_blank">💬 WHATSAPP 1: 0708 525 9991</a><br>
+<a class="btn" style="background:#128C7E" href="https://wa.me/2348081556330?text=Hello%20Brooklynn%20FC!%20I%20want%20to%20ask%20about..." target="_blank">💬 WHATSAPP 2: 0808 155 6330</a>
+<p style="color:#aaa;font-size:13px">We reply within few hours • 9am - 9pm WAT</p>
+</div>
+
+<div class="card">
+<h2>📝 Send Us Message</h2>
+<p>Fill this form — e go open your WhatsApp with your message ready.</p>
+<label>Your Name:</label><input id="name" placeholder="e.g. Chinedu">
+<label>What You Wan Ask About?</label>
+<select id="topic"><option>General Question</option><option>Shop / Order</option><option>Tickets / Match Day</option><option>Fan Club / Join Us</option><option>Advert / Partnership</option><option>Report Problem On Site</option></select>
+<label>Which WhatsApp You Wan Send To?</label>
+<select id="waChoice"><option value="2347085259991">WhatsApp 1 - 0708 525 9991</option><option value="2348081556330">WhatsApp 2 - 0808 155 6330</option></select>
+<label>Your Message:</label><textarea id="msg" rows="4" placeholder="Type your message here..."></textarea>
+<button class="btn" onclick="sendWA()">📤 SEND VIA WHATSAPP</button>
+<button class="btn2" onclick="sendEmail()">📧 SEND VIA EMAIL</button>
+</div>
+
+<div class="card">
+<h2>📍 Other Ways To Reach Us</h2>
+<p>📧 Email: <b>hello@brooklynnfc.com</b></p>
+<p>📱 WhatsApp: 0708 525 9991 / 0808 155 6330</p>
+<p>📍 Lagos, Nigeria • Santiago Bernabeu Vibes</p>
+<p>🕐 Mon - Sun: 9am - 9pm WAT</p>
+</div>
+
+<script>
+function sendWA(){
+  let n=document.getElementById('name').value || 'Fan';
+  let t=document.getElementById('topic').value;
+  let m=document.getElementById('msg').value || 'Hello!';
+  let wa=document.getElementById('waChoice').value;
+  let text = `Hello Brooklynn FC! My name is ${n}. Topic: ${t}. Message: ${m}`;
+  window.open(`https://wa.me/${wa}?text=`+encodeURIComponent(text),'_blank');
+}
+function sendEmail(){ let n=document.getElementById('name').value||'Fan'; let m=document.getElementById('msg').value||''; window.location.href=`mailto:hello@brooklynnfc.com?subject=Contact from ${n}&body=${encodeURIComponent(m)}`; }
+</script>
+
+<div style="position:fixed;bottom:0;left:0;right:0;background:#111;border-top:2px solid #FFD700;padding:10px;text-align:center;z-index:1000;display:flex;gap:8px;justify-content:center;flex-wrap:wrap"><a href="https://wa.me/2347085259991" style="background:#25D366;color:white;padding:10px 16px;border-radius:20px;font-weight:bold;text-decoration:none">💬 WHATSAPP</a><a href="contact.html" style="background:#FFD700;color:black;padding:10px 16px;border-radius:20px;font-weight:bold;text-decoration:none">📞 CONTACT</a><a href="shop.html" style="background:#222;color:#FFD700;border:1px solid #FFD700;padding:10px 16px;border-radius:20px;text-decoration:none">🛍️ SHOP</a></div>
+<div style="height:70px"></div></body></html>
