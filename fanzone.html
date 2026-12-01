@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html><head><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Fan Zone - Real Madrid</title>
+<title>Fan Zone - Madrid Fan Base</title>
 <style>
 body{margin:0;font-family:Arial;background:#f5f5f5;text-align:center}
 nav{background:#0a0a0a;color:#d4af37;padding:12px;font-weight:bold;position:sticky;top:0;z-index:100}
@@ -69,7 +69,7 @@ nav a:hover, nav a:active{
 <a href="contact.html">📞 CONTACT</a><a href="login.html">🔐 LOGIN</a>
 <a href="highlights.html">🎥 HIGHLIGHTS</a><a href="shop.html">🛍️ SHOP</a></nav>
 <h1>🗳️ FAN ZONE</h1>
-<p>By Brooklyn • For Real Madrid Fans!</p>
+<p>By Brooklyn • For Madrid Fan Base Fans!</p>
 <div class="card">
 <h2>🗳️ POLL: Who is Man of the Match?</h2>
 <div id="poll">
@@ -101,15 +101,15 @@ function vote(name){ votes[name]=(votes[name]||0)+1; localStorage.setItem('rm_vo
 function showPoll(){ let total=Object.values(votes).reduce((a,b)=>a+b,0); let html='<h3>Results - '+total+' votes:</h3>'; for(let k in votes){ let pct=Math.round(votes[k]/total*100); html+='<b>'+k+' - '+votes[k]+' votes ('+pct+'%)</b><div class="bar"><div class="fill" style="width:'+pct+'%"></div></div>'; } document.getElementById('poll-result').innerHTML=html; }
 showPoll();
 const quizPool=[
- {q:"How many Champions Leagues has Real Madrid won?", opts:["13","14","15","16"], ans:2},
- {q:"Who is Real Madrid top scorer EVER?", opts:["Raúl","Benzema","Cristiano Ronaldo","Di Stéfano"], ans:2},
- {q:"What year was Real Madrid founded?", opts:["1900","1902","1910","1920"], ans:1},
+ {q:"How many Champions Leagues has Madrid Fan Base won?", opts:["13","14","15","16"], ans:2},
+ {q:"Who is Madrid Fan Base top scorer EVER?", opts:["Raúl","Benzema","Cristiano Ronaldo","Di Stéfano"], ans:2},
+ {q:"What year was Madrid Fan Base founded?", opts:["1900","1902","1910","1920"], ans:1},
  {q:"Who scored the 93rd minute header in 2014 UCL Final?", opts:["Ronaldo","Bale","Ramos","Modrić"], ans:2},
  {q:"How many trophies has Modrić won at Madrid?", opts:["22","25","28","30"], ans:2},
- {q:"Who has the MOST appearances for Real Madrid?", opts:["Casillas","Raúl","Sanchís","Ramos"], ans:1},
- {q:"Who has the MOST assists for Real Madrid?", opts:["Ronaldo","Modrić","Benzema","Zidane"], ans:2},
- {q:"What is Real Madrid's biggest win ever?", opts:["11-1 vs Barça","8-0 vs Malmö","10-0 vs Elche","9-0 vs Sevilla"], ans:0},
- {q:"What is the name of Real Madrid's stadium?", opts:["Camp Nou","Wembley","Santiago Bernabéu","Metropolitano"], ans:2},
+ {q:"Who has the MOST appearances for Madrid Fan Base?", opts:["Casillas","Raúl","Sanchís","Ramos"], ans:1},
+ {q:"Who has the MOST assists for Madrid Fan Base?", opts:["Ronaldo","Modrić","Benzema","Zidane"], ans:2},
+ {q:"What is Madrid Fan Base's biggest win ever?", opts:["11-1 vs Barça","8-0 vs Malmö","10-0 vs Elche","9-0 vs Sevilla"], ans:0},
+ {q:"What is the name of Madrid Fan Base's stadium?", opts:["Camp Nou","Wembley","Santiago Bernabéu","Metropolitano"], ans:2},
  {q:"How many goals did Ronaldo score for Madrid?", opts:["323","354","450","500"], ans:2},
  {q:"Who won Ballon d'Or in 2022?", opts:["Messi","Ronaldo","Benzema","Modrić"], ans:2},
  {q:"What is Brooklyn's website called?", opts:["Madrid Fan Base","MadridFan","Hala Madrid","Obilaboy"], ans:0},

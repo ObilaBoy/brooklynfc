@@ -129,7 +129,7 @@ function renderRumours(votesData){
     let yp = Math.round(v.yes/total*100);
     let np = 100-yp;
     let tagClass = t.status==='hot'?'hot':t.status==='done'?'done':t.status==='rejected'?'no':'';
-    html += `<div class="rumour ${t.status}"><span class="tag ${tagClass}">${t.tag}</span><h3>${t.flag} ${t.name} to Real Madrid?</h3><p>From: ${t.club} - ${t.desc}</p>${t.brooklyn?`<p><b>Brooklyn's Opinion:</b> ${t.brooklyn}</p>`:''}${t.status==='done'?'':`<div class="vote"><button class="yes" onclick="vote('${t.id}','yes')">✅ YES! SIGN HIM!</button><button class="no" onclick="vote('${t.id}','no')">❌ NO!</button></div><div class="bar"><div class="barYes" style="width:${yp}%"></div><div class="barNo" style="width:${np}%"></div></div><p class="perc">${yp}% YES - ${np}% NO - ${total} fans voted! - LIVE!</p>`}</div>`;
+    html += `<div class="rumour ${t.status}"><span class="tag ${tagClass}">${t.tag}</span><h3>${t.flag} ${t.name} to Madrid Fan Base?</h3><p>From: ${t.club} - ${t.desc}</p>${t.brooklyn?`<p><b>Brooklyn's Opinion:</b> ${t.brooklyn}</p>`:''}${t.status==='done'?'':`<div class="vote"><button class="yes" onclick="vote('${t.id}','yes')">✅ YES! SIGN HIM!</button><button class="no" onclick="vote('${t.id}','no')">❌ NO!</button></div><div class="bar"><div class="barYes" style="width:${yp}%"></div><div class="barNo" style="width:${np}%"></div></div><p class="perc">${yp}% YES - ${np}% NO - ${total} fans voted! - LIVE!</p>`}</div>`;
   });
   document.getElementById('rumourList').innerHTML = html;
 }

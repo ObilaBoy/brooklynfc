@@ -25,7 +25,7 @@ async function loadHighlights(){
     const data = await res.json();
     const matches = (data.results || []).filter(m => m.strVideo && m.strVideo.includes('youtube'));
     if(matches.length > 0){
-      status.innerText = '✅ Auto-loaded from last Real Madrid matches - tap ▶️ to play inside site';
+      status.innerText = '✅ Auto-loaded from last Madrid Fan Base matches - tap ▶️ to play inside site';
       box.innerHTML = matches.slice(0,3).map(m => {
         let vid = '';
         try{ vid = new URL(m.strVideo).searchParams.get('v'); }catch(e){ vid = m.strVideo.split('v=')[1]?.split('&')[0]; }
@@ -37,7 +37,7 @@ async function loadHighlights(){
     const rss = await fetch('https://api.rss2json.com/v1/api.json?rss_url=https://www.youtube.com/feeds/videos.xml?channel_id=UCWV3obHLACeLCxTQhQkLhQg');
     const rssData = await rss.json();
     const items = (rssData.items || []).slice(0,3);
-    status.innerText = '✅ Latest from Real Madrid YouTube';
+    status.innerText = '✅ Latest from Madrid Fan Base YouTube';
     box.innerHTML = items.map(v => {
       const vid = v.link.split('v=')[1];
       return `<div class="card"><h2>🔥 ${v.title}</h2><iframe src="https://www.youtube.com/embed/${vid}" allowfullscreen></iframe></div>`;
@@ -47,7 +47,7 @@ async function loadHighlights(){
     box.innerHTML = `<button class="btn2" onclick="loadHighlights()">🔄 RETRY HIGHLIGHTS</button>`;
   }
 }
-function doSearch(){ let q=document.getElementById('search').value || 'Real Madrid highlights'; window.open('https://www.youtube.com/results?search_query='+encodeURIComponent('Real Madrid '+q),'_blank'); }
+function doSearch(){ let q=document.getElementById('search').value || 'Madrid Fan Base highlights'; window.open('https://www.youtube.com/results?search_query='+encodeURIComponent('Madrid Fan Base '+q),'_blank'); }
 loadHighlights();
 </script>
 

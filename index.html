@@ -2,7 +2,7 @@
 <html>
 <head>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Real Madrid - Hala Madrid!</title>
+<title>Madrid Fan Base - Hala Madrid!</title>
 <style>
 body{margin:0;font-family:Arial;background:#f5f5f5;text-align:center}
 nav{background:#0a0a0a;color:#d4af37;padding:12px;font-weight:bold;position:sticky;top:0;z-index:100}
@@ -91,15 +91,15 @@ nav a:hover, nav a:active{
 
 <div class="header">
 <img class="crest" src="https://upload.wikimedia.org/wikipedia/en/thumb/5/56/Real_Madrid_CF.svg/800px-Real_Madrid_CF.svg.png" onerror="this.src='https://a.espncdn.com/i/teamlogos/soccer/500/86.png'">
-<h1>REAL MADRID C.F.</h1>
-<p>Welcome to the best club in the world!<br>15x Champions League Winners - Hala Madrid!</p>
+<h1>MADRID FAN BASE</h1>
+<p>Welcome to the biggest Madrid Fan Base in Lagos!<br>15x Champions League Winners - Hala Madrid!</p>
 <p id="welcomeMsg" style="color:#b8860b;font-weight:bold"></p>
 </div>
 
 <div class="card">
 <h2>👔 
 <div class="card" style="text-align:left">
-<h2>📜 REAL MADRID HISTORY</h2>
+<h2>📜 MADRID FAN BASE HISTORY</h2>
 <p><b>Founded 6 March 1902.</b> From a small Madrid club to Best Club of the 20th Century...</p>
 <details><summary style="background:#d4af37;padding:8px 14px;border-radius:20px;font-weight:bold;cursor:pointer;display:inline-block">📖 Read More - Full History</summary>
 <div style="line-height:1.7;font-size:14px;margin-top:10px">
@@ -139,8 +139,8 @@ nav a:hover, nav a:active{
 <b>👔 Manager with MOST TROPHIES:</b><br>Carlo Ancelotti - <b>15 trophies</b> (3 UCL)<br>Zidane - 11 (3 UCL in a row!) • Muñoz - 14 (9 La Liga!)<br><br>
 <b>⚽ HIGHEST GOAL SCORER:</b><br>Cristiano Ronaldo - <b>450 goals</b> in 438 games<br>Benzema - 354 • Raúl - 323<br><br>
 <b>🎯 HIGHEST ASSIST:</b><br>Karim Benzema - <b>165 assists</b><br>Ronaldo - 131 • Modrić - 95<br><br>
-<b>💪 BIGGEST WIN:</b><br><b>Real Madrid 11-1 Barcelona</b> - Copa del Rey, 13 June 1943<br>Biggest League Win: 11-2 vs Elche (1960)<br><br>
-<b>😢 BIGGEST LOSS:</b><br><b>Espanyol 8-1 Real Madrid</b> - La Liga, 5 March 1930<br><br>
+<b>💪 BIGGEST WIN:</b><br><b>Madrid Fan Base 11-1 Barcelona</b> - Copa del Rey, 13 June 1943<br>Biggest League Win: 11-2 vs Elche (1960)<br><br>
+<b>😢 BIGGEST LOSS:</b><br><b>Espanyol 8-1 Madrid Fan Base</b> - La Liga, 5 March 1930<br><br>
 <b>👕 MOST APPEARANCES:</b><br>Raúl - <b>741 games</b><br>Casillas - 725 • Sanchís - 710<br><br>
 <b>🧤 KEEPER MOST CLEAN SHEETS:</b><br>Iker Casillas - <b>264 clean sheets</b><br>Courtois - 102+ (still counting!)<br><br>
 <b>🟥 MOST RED CARDS:</b><br><b>Sergio Ramos - 26 red cards!</b> (21 La Liga + 5 UCL)<br><br>
@@ -151,7 +151,7 @@ nav a:hover, nav a:active{
 <h2>👔 THE BOSS</h2></h2>
 <div class="mourinho">
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Jose_Mourinho_2017.jpg/440px-Jose_Mourinho_2017.jpg">
-<div><b>José Mourinho - Manager</b><br><span style="font-size:13px">The Special One is BACK! 178 Matches • 127 Wins<br>"I am Real Madrid. Hala Madrid!"</span><br><a href="team.html"><button style="width:auto;padding:8px 14px">See Full Team →</button></a></div>
+<div><b>José Mourinho - Manager</b><br><span style="font-size:13px">The Special One is BACK! 178 Matches • 127 Wins<br>"I am Madrid Fan Base. Hala Madrid!"</span><br><a href="team.html"><button style="width:auto;padding:8px 14px">See Full Team →</button></a></div>
 </div>
 </div>
 
@@ -180,7 +180,7 @@ nav a:hover, nav a:active{
 </div>
 
 <div id="loginBox"><div class="loginInner">
-<h2>Login to Real Madrid</h2>
+<h2>Login to Madrid Fan Base</h2>
 <input id="nameInput" placeholder="Enter your name"><br>
 <input id="passInput" type="password" placeholder="Create / Enter password"><br>
 <label><input type="checkbox" id="rememberCheck" checked style="width:auto"> Remember Me</label><br>
@@ -211,7 +211,7 @@ function doLogin(){
   document.getElementById('welcomeMsg').innerHTML="
 <div style="text-align:center;background:linear-gradient(90deg,#0a0a0a,#2a2a00);color:#d4af37;padding:14px;margin:12px;border-radius:12px;border:2px solid #d4af37">
 <div style="font-size:22px;font-weight:bold">👑 Created by BROOKLYN 👑</div>
-<div style="font-size:13px;margin-top:4px">Founder • Owner • Biggest Real Madrid Fan in the World! • Hala Madrid!</div>
+<div style="font-size:13px;margin-top:4px">Founder • Owner • Biggest Madrid Fan Base Fan in the World! • Hala Madrid!</div>
 <div style="font-size:12px;margin-top:4px;opacity:0.8">Website built by Brooklyn - 2026</div>
 </div>
 <p>Welcome back, "+name+"! 👑";
@@ -229,7 +229,7 @@ fetch('https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/standings')
 .then(r=>r.json()).then(d=>{
   let entries=d.children[0].standings.entries.slice(0,3);
   let html="<table><tr><th>#</th><th>Team</th><th>Pts</th></tr>";
-  entries.forEach((t,i)=>{let isReal=t.team.displayName.includes("Real Madrid"); let pts=t.stats.find(x=>x.name==='points').value; html+="<tr"+(isReal?" class='real'":"")+"><td>"+(i+1)+"</td><td>"+t.team.displayName+(isReal?" 👑":"")+"</td><td><b>"+pts+"</b></td></tr>";});
+  entries.forEach((t,i)=>{let isReal=t.team.displayName.includes("Madrid Fan Base"); let pts=t.stats.find(x=>x.name==='points').value; html+="<tr"+(isReal?" class='real'":"")+"><td>"+(i+1)+"</td><td>"+t.team.displayName+(isReal?" 👑":"")+"</td><td><b>"+pts+"</b></td></tr>";});
   html+="</table>"; document.getElementById('top3').innerHTML=html;
 });
 fetch('https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/news?team=86&limit=3')
@@ -239,7 +239,7 @@ fetch('https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/news?team=86&l
   }
 });
 </script>
-<div style="text-align:center;padding:20px;background:#0a0a0a;color:#d4af37;margin-top:20px;border-radius:12px"><b>👑 Created by Brooklyn 👑</b><br><span style="font-size:12px">Founder & Owner of Madrid Fan Base Real Madrid Fan Site • Hala Madrid!</span></div>
+<div style="text-align:center;padding:20px;background:#0a0a0a;color:#d4af37;margin-top:20px;border-radius:12px"><b>👑 Created by Brooklyn 👑</b><br><span style="font-size:12px">Founder & Owner of Madrid Fan Base Madrid Fan Base Fan Site • Hala Madrid!</span></div>
 <div id="anthemBar" style="position:fixed;bottom:0;left:0;right:0;background:#111;border-top:2px solid #FFD700;padding:10px;text-align:center;z-index:1000;display:flex;gap:8px;justify-content:center;flex-wrap:wrap">
 <button onclick="playAnthem()" style="background:#FFD700;color:black;border:none;padding:10px 16px;border-radius:20px;font-weight:bold;cursor:pointer">🔊 PLAY ANTHEM</button>
 <button onclick="toggleMode()" style="background:#222;color:#FFD700;border:1px solid #FFD700;padding:10px 16px;border-radius:20px;font-weight:bold;cursor:pointer">🌙 DARK / LIGHT</button>

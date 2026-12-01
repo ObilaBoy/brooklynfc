@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html><head><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Fan Zone - Real Madrid - By Brooklyn</title>
+<title>Fan Zone - Madrid Fan Base - By Brooklyn</title>
 <style>
 body{margin:0;font-family:Arial;background:#f5f5f5;text-align:center}
 nav{background:#0a0a0a;color:#d4af37;padding:12px;font-weight:bold;position:sticky;top:0;z-index:100}
@@ -80,7 +80,7 @@ nav a:hover, nav a:active{
 <a href="contact.html">📞 CONTACT</a><a href="login.html">🔐 LOGIN</a>
 <a href="highlights.html">🎥 HIGHLIGHTS</a><a href="shop.html">🛍️ SHOP</a></nav>
 <h1>🗳️ FAN ZONE</h1>
-<p>By Brooklyn • For Real Madrid Fans!</p>
+<p>By Brooklyn • For Madrid Fan Base Fans!</p>
 
 <div class="card">
 <h2>🗳️ POLL: Who is Man of the Match?</h2>
@@ -116,12 +116,12 @@ function vote(name){ votes[name]=(votes[name]||0)+1; localStorage.setItem('rm_vo
 function showPoll(){ let total=Object.values(votes).reduce((a,b)=>a+b,0); let html='<h3>Results - '+total+' votes:</h3>'; for(let k in votes){ let pct=Math.round(votes[k]/total*100); html+='<b>'+k+' - '+votes[k]+' votes ('+pct+'%)</b><div class="bar"><div class="fill" style="width:'+pct+'%"></div></div>'; } document.getElementById('poll-result').innerHTML=html; }
 showPoll();
 const quizPool=[
- {q:"How many Champions Leagues has Real Madrid won?", opts:["13","14","15","16"], ans:2},
- {q:"Who is Real Madrid top scorer EVER?", opts:["Raúl","Benzema","Cristiano Ronaldo","Di Stéfano"], ans:2},
- {q:"What year was Real Madrid founded?", opts:["1900","1902","1910","1920"], ans:1},
+ {q:"How many Champions Leagues has Madrid Fan Base won?", opts:["13","14","15","16"], ans:2},
+ {q:"Who is Madrid Fan Base top scorer EVER?", opts:["Raúl","Benzema","Cristiano Ronaldo","Di Stéfano"], ans:2},
+ {q:"What year was Madrid Fan Base founded?", opts:["1900","1902","1910","1920"], ans:1},
  {q:"Who scored the 93rd minute header in 2014 UCL Final?", opts:["Ronaldo","Bale","Ramos","Modrić"], ans:2},
  {q:"What is Brooklyn's website called?", opts:["Madrid Fan Base","MadridFan","Hala Madrid","Obilaboy"], ans:0},
- {q:"What is the name of Real Madrid's stadium?", opts:["Camp Nou","Wembley","Santiago Bernabéu","Metropolitano"], ans:2},
+ {q:"What is the name of Madrid Fan Base's stadium?", opts:["Camp Nou","Wembley","Santiago Bernabéu","Metropolitano"], ans:2},
 ];
 
 // --- UNLIMITED GENERATOR - Creates 1000+ questions from real facts! ---
@@ -140,7 +140,7 @@ const players = [
  {n:"Alfredo Di Stéfano", goals:308, games:396, num:9, country:"Argentina", ucl:5, ballon:1},
 ];
 const clubs = [
- {n:"Real Madrid", ucl:15, liga:36, founded:1902},
+ {n:"Madrid Fan Base", ucl:15, liga:36, founded:1902},
  {n:"Barcelona", ucl:5, liga:28, founded:1899},
  {n:"Manchester United", ucl:3, liga:20, founded:1878},
  {n:"AC Milan", ucl:7, liga:19, founded:1899},
@@ -156,9 +156,9 @@ function genQuestions(){
   // 1. Player goals questions - 12 players x many combos = 100s
   players.forEach(pl=>{
     let o=makeOpts(String(pl.goals), [String(pl.goals+20), String(pl.goals-15), String(pl.goals+50)]);
-    out.push({q:`How many goals did ${pl.n} score for Real Madrid?`, opts:o.opts, ans:o.ans});
+    out.push({q:`How many goals did ${pl.n} score for Madrid Fan Base?`, opts:o.opts, ans:o.ans});
     let o2=makeOpts(String(pl.num), [String(pl.num+1), String(pl.num+2), String(pl.num-1)]);
-    out.push({q:`What shirt number did ${pl.n} wear at Real Madrid?`, opts:o2.opts, ans:o2.ans});
+    out.push({q:`What shirt number did ${pl.n} wear at Madrid Fan Base?`, opts:o2.opts, ans:o2.ans});
     let o3=makeOpts(pl.country, shuffle(["Spain","Brazil","France","Portugal","England","Croatia","Germany","Argentina","Wales"]).filter(c=>c!==pl.country).slice(0,3));
     out.push({q:`Where is ${pl.n} from? Which country?`, opts:o3.opts, ans:o3.ans});
     let o4=makeOpts(String(pl.ucl), [String(pl.ucl+1), String(pl.ucl+2), String(Math.max(0,pl.ucl-1))]);
@@ -185,12 +185,12 @@ function genQuestions(){
   }
   // 4. True / False style - 100s
   const facts=[
-    ["Real Madrid has won 15 Champions Leagues","True","False","Maybe","No"],
-    ["Cristiano Ronaldo scored 450 goals for Real Madrid","True","False","Maybe","No"],
+    ["Madrid Fan Base has won 15 Champions Leagues","True","False","Maybe","No"],
+    ["Cristiano Ronaldo scored 450 goals for Madrid Fan Base","True","False","Maybe","No"],
     ["Santiago Bernabéu is in Barcelona","False","True","Maybe","Yes"],
     ["Brooklyn is the founder of this website","True","False","Maybe","No"],
-    ["Messi plays for Real Madrid","False","True","Maybe","Yes"],
-    ["Real Madrid was founded in 1902","True","False","Maybe","No"],
+    ["Messi plays for Madrid Fan Base","False","True","Maybe","Yes"],
+    ["Madrid Fan Base was founded in 1902","True","False","Maybe","No"],
   ];
   facts.forEach(f=>{
     for(let k=0;k<20;k++){
